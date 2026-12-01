@@ -6,7 +6,7 @@ langchain-community>=0.3.24,<0.4
 langchain-text-splitters>=0.3.8
 chromadb
 openai>=3.1.0
-tiktoken>=0.7.0
+tiktoken>=0.14.0
 sentence-transformers>=6.2.0
 
 # Document loading
