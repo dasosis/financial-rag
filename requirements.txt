@@ -15,7 +15,7 @@ beautifulsoup4>=4.12      # EDGAR HTML 10-Ks (html_filing.py)
 lxml>=5.2
 
 # Serving
-fastapi>=0.115.12
+fastapi>=0.165.0
 uvicorn[standard]>=0.34.2
 streamlit>=1.66.1
 Authlib>=1.3.2             # st.login (OIDC sign-in via Cognito)
