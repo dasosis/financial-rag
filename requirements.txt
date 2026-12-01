@@ -3,7 +3,7 @@ langchain>=1.4.7
 langchain-openai>=0.3.16
 langchain-chroma
 langchain-community>=0.3.24,<0.4
-langchain-text-splitters>=0.3.8
+langchain-text-splitters>=1.2.0
 chromadb
 openai>=3.1.0
 tiktoken>=0.14.0
