@@ -10,7 +10,7 @@ tiktoken>=0.14.0
 sentence-transformers>=6.2.0
 
 # Document loading
-pypdf>=6.16.1
+pypdf>=7.4.2
 beautifulsoup4>=4.12      # EDGAR HTML 10-Ks (html_filing.py)
 lxml>=5.2
 
