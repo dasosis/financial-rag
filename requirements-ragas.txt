@@ -1,4 +1,4 @@
 # Optional: only evaluate.py (the RAGAs judge) needs these. Python 3.12 or older.
 -r requirements.txt
-ragas>=0.2.15
+ragas>=0.4.4
 datasets>=3.5.0
