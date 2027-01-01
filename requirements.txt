@@ -11,7 +11,7 @@ sentence-transformers>=6.2.0
 
 # Document loading
 pypdf>=7.4.2
-beautifulsoup4>=4.12      # EDGAR HTML 10-Ks (html_filing.py)
+beautifulsoup4>=4.15.0      # EDGAR HTML 10-Ks (html_filing.py)
 lxml>=6.2.1
 
 # Serving
